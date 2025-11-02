@@ -169,7 +169,7 @@ function updateBigButton() {
     const usedButtons = usedColors.getElementsByClassName('color-button');
     bigButton.textContent = usedButtons.length > 0 
         ? `Progressed: ${usedButtons.length} அதிகாரம்` 
-        : 'Current Fruit Color';
+        : 'Progress';
 }
 
 window.onload = () => {

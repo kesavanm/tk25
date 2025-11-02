@@ -1,20 +1,68 @@
 .container {
     max-width: 800px;
     margin: 20px auto;
+    padding: 0 15px;
     font-family: Arial, sans-serif;
+}
+
+.action-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.primary-button {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    min-height: 50px;
+}
+
+#random-button {
+    background-color: #007bff;
+    color: white;
+}
+
+#reveal-button {
+    background-color: #4CAF50;
+    color: white;
+}
+
+#reset-button {
+    background-color: #dc3545;
+    color: white;
 }
 
 .boxes-container {
     display: flex;
-    justify-content: space-between;
-    margin-top: 20px;
+    flex-direction: column;
+    gap: 20px;
 }
 
 .box {
-    width: 45%;
+    width: 100%;
     padding: 15px;
     border: 1px solid #ccc;
-    border-radius: 5px;
+    border-radius: 8px;
+}
+
+.color-button {
+    margin: 5px;
+    padding: 12px 20px;
+    font-size: 1rem;
+    border: 2px solid #333;
+    border-radius: 6px;
+    min-height: 44px;
+}
+
+#fruit-name {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    padding: 15px;
 }
 
 #current-fruit {
@@ -26,17 +74,6 @@
     padding: 20px 40px;
     font-size: 20px;
     cursor: pointer;
-}
-
-.color-button {
-    margin: 5px;
-    padding: 10px 20px;
-    cursor: pointer;
-    border: 2px solid #333;
-    border-radius: 4px;
-    color: #333;
-    background-color: white;
-    min-width: 80px;
 }
 
 #last-selected {
@@ -70,34 +107,27 @@
     border-radius: 5px;
 }
 
-#fruit-name {
-    font-size: 24px;
-    font-weight: bold;
-    color: #856404;
-}
-
 .hidden {
     display: none;
 }
 
-#random-button {
-    margin-left: 10px;
-    padding: 15px 30px;
-    font-size: 16px;
-    cursor: pointer;
-    background-color: #007bff;
-    color: white;
-    border: none;
-    border-radius: 4px;
-}
+@media (min-width: 768px) {
+    .action-buttons {
+        flex-direction: row;
+        justify-content: center;
+    }
 
-#reset-button {
-    margin-left: 10px;
-    padding: 15px 30px;
-    font-size: 16px;
-    cursor: pointer;
-    background-color: #dc3545;
-    color: white;
-    border: none;
-    border-radius: 4px;
+    .primary-button {
+        width: auto;
+        min-width: 200px;
+    }
+
+    .boxes-container {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .box {
+        width: 45%;
+    }
 }
